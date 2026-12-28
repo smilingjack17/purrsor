@@ -1,0 +1,9 @@
+/work/
+/preview/
+*.exe
+*.ini
+*.pdb
+*.user
+.vs/
+Thumbs.db
+.DS_Store
