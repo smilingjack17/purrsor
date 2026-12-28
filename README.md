@@ -2,7 +2,7 @@
 
 A cat for your Windows cursor. It chases the mouse, takes naps on company time, and has strong opinions about the volume.
 
-![A black cat bats a lime cursor toward a white cat, while a ginger cat tries to sleep. The three take turns chasing, tumbling and meowing.](media/purrsor.gif)
+![A black cat bats a lime cursor toward a white cat, while a ginger cat tries to sleep. The three take turns chasing, tumbling and meowing.](media/purrsor-transparent.gif)
 
 **[Download purrsor.exe](https://github.com/smilingjack17/purrsor/releases/latest/download/purrsor.exe)** · [Release notes](https://github.com/smilingjack17/purrsor/releases/latest) · Windows 10/11 x64 · .NET Framework 4.8
 
